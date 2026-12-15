@@ -17,9 +17,12 @@ Item {
     }
 
     function getItems(query) {
-        // console.log("Converter 1 query:", query)
 
         const trimmed = query.trim();
+        if (trimmed === "") {
+            return null
+        }
+
         const parts = trimmed.split(/\\+/);
         const locale = Qt.locale();
 
@@ -47,8 +50,6 @@ Item {
 
             if (!isNaN(value)) {
 
-                // console.log("some single number mode", value)
-
                 const date = new Date(value * 1000);
 
                 if (!isNaN(date.getTime())) {
@@ -56,8 +57,6 @@ Item {
                 }
 
             } else {
-
-                // console.log("not number mode - try to detect date-time format", trimmed)
 
                 let dateObj = new Date(trimmed);
                 const parsedAsNative = !isNaN(dateObj.getTime());
