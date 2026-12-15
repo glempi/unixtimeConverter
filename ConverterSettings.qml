@@ -17,7 +17,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "Convert Unix timestamps to readable dates and convert date strings back to Unix timestamps."
+        text: "Open the launcher and type what you want to convert. No trigger prefix is needed."
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.surfaceVariantText
         wrapMode: Text.WordWrap
@@ -43,7 +43,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "~1704067200"
+        text: "1704067200"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
@@ -61,7 +61,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "~1704067200 iso"
+        text: "1704067200 iso"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
@@ -70,7 +70,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "~1704067200 yyyy-MM-dd HH:mm:ss"
+        text: "1704067200 yyyy-MM-dd HH:mm:ss"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
@@ -96,7 +96,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "~2024-01-01"
+        text: "2024-01-01"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
@@ -105,7 +105,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "~01-01-2024"
+        text: "01-01-2024"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
@@ -114,7 +114,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "~2024-01-01T12:30:00"
+        text: "2024-01-01T12:30:00"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
