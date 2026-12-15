@@ -1,7 +1,7 @@
 {
   "id": "unixtimeConverter",
   "name": "Unixtime converter",
-  "description": "unixtime to human readable format",
+  "description": "unixtime to human readable format and back",
   "version": "1.0.0",
   "author": "magum",
   "icon": "compare_arrows",
