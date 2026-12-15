@@ -13,11 +13,12 @@ PluginSettings {
         font.pixelSize: Theme.fontSizeLarge
         font.weight: Font.Bold
         color: Theme.surfaceText
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
         width: parent.width
-        text: "Open the launcher and type what you want to convert. No trigger prefix is needed."
+        text: "Open the launcher and type a value to convert."
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.surfaceVariantText
         wrapMode: Text.WordWrap
@@ -26,19 +27,12 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "Unix Timestamp to Date"
+        text: "Timestamp to Date"
         font.pixelSize: Theme.fontSizeMedium
         font.weight: Font.SemiBold
         color: Theme.surfaceText
         topPadding: Theme.spacingM
-    }
-
-    StyledText {
-        width: parent.width
-        text: "Enter a Unix timestamp to get ISO 8601 output."
-        font.pixelSize: Theme.fontSizeSmall
-        color: Theme.surfaceVariantText
-        wrapMode: Text.WordWrap
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
@@ -48,15 +42,7 @@ PluginSettings {
         color: Theme.primary
         wrapMode: Text.WordWrap
         font.family: "monospace"
-    }
-
-    StyledText {
-        width: parent.width
-        text: "Add iso explicitly, or use a Qt date-time format for custom output."
-        font.pixelSize: Theme.fontSizeSmall
-        color: Theme.surfaceVariantText
-        wrapMode: Text.WordWrap
-        topPadding: Theme.spacingM
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
@@ -66,6 +52,7 @@ PluginSettings {
         color: Theme.primary
         wrapMode: Text.WordWrap
         font.family: "monospace"
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
@@ -75,6 +62,7 @@ PluginSettings {
         color: Theme.primary
         wrapMode: Text.WordWrap
         font.family: "monospace"
+        bottomPadding: Theme.spacingM
     }
 
     StyledText {
@@ -84,14 +72,7 @@ PluginSettings {
         font.weight: Font.SemiBold
         color: Theme.surfaceText
         topPadding: Theme.spacingM
-    }
-
-    StyledText {
-        width: parent.width
-        text: "Enter a date or date-time value to convert it to seconds since January 1, 1970."
-        font.pixelSize: Theme.fontSizeSmall
-        color: Theme.surfaceVariantText
-        wrapMode: Text.WordWrap
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
@@ -101,6 +82,7 @@ PluginSettings {
         color: Theme.primary
         wrapMode: Text.WordWrap
         font.family: "monospace"
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
@@ -110,6 +92,7 @@ PluginSettings {
         color: Theme.primary
         wrapMode: Text.WordWrap
         font.family: "monospace"
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
@@ -119,6 +102,7 @@ PluginSettings {
         color: Theme.primary
         wrapMode: Text.WordWrap
         font.family: "monospace"
+        bottomPadding: Theme.spacingM
     }
 
     StyledText {
@@ -128,6 +112,7 @@ PluginSettings {
         font.weight: Font.SemiBold
         color: Theme.surfaceText
         topPadding: Theme.spacingM
+        bottomPadding: Theme.spacingS
     }
 
     StyledText {
