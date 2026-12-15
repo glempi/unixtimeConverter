@@ -47,7 +47,7 @@ PluginSettings {
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
-        font.family: "monospace"
+        font.family: Theme.monoFontFamily
     }
 
     StyledText {

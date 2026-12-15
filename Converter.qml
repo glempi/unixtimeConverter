@@ -6,18 +6,18 @@ Item {
     id: root
 
     property var pluginService: null
-    property string trigger: "`"
+    property string trigger: "~"
     signal itemsChanged()
 
     Component.onCompleted: {
         console.info("Converter: Plugin loaded")
         if (pluginService) {
-            trigger = pluginService.loadPluginData("unixtimeConverter", "trigger", "`")
+            trigger = pluginService.loadPluginData("unixtimeConverter", "trigger", "~")
         }
     }
 
     function getItems(query) {
-        console.log("Converter 1 query:", query)
+        // console.log("Converter 1 query:", query)
 
         const trimmed = query.trim();
         const parts = trimmed.split(/\s+/);
@@ -35,7 +35,7 @@ Item {
                 return null
             }
 
-            const format = parts[1];
+            const format = parts.slice(1).join(" ")
 
             if (format.toLowerCase() === "iso") {
                 result = date.toISOString();
@@ -48,7 +48,7 @@ Item {
 
             if (!isNaN(value)) {
 
-                console.log("some single number mode", value)
+                // console.log("some single number mode", value)
 
                 const date = new Date(value * 1000);
 
@@ -58,7 +58,7 @@ Item {
 
             } else {
 
-                console.log("not number mode - try to detect date-time format", trimmed)
+                // console.log("not number mode - try to detect date-time format", trimmed)
 
                 let date = new Date(trimmed);
 
