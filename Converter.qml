@@ -34,7 +34,7 @@ Item {
                 return null
             }
 
-            format = parts[1]
+            format = parts[1].trim()
 
             if (format.toLowerCase() === "iso") {
                 result = date.toISOString();
