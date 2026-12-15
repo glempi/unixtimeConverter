@@ -60,6 +60,7 @@ Item {
                 // console.log("not number mode - try to detect date-time format", trimmed)
 
                 let dateObj = new Date(trimmed);
+                const parsedAsNative = !isNaN(dateObj.getTime());
 
                 if (!dateObj || isNaN(dateObj.getTime())) {
 
@@ -103,7 +104,9 @@ Item {
 
                 if (dateObj && !isNaN(dateObj.getTime())) {
 
-                    const date = trimmed.endsWith("Z") ? dateObj : new Date(Date.UTC(
+                    const hasExplicitTimezone = /(?:Z|GMT|UTC|[+-]\d{2}:?\d{2})$/i.test(trimmed);
+                    const isIsoDateOnly = /^\d{4}-\d{2}-\d{2}$/.test(trimmed);
+                    const date = parsedAsNative && (hasExplicitTimezone || isIsoDateOnly) ? dateObj : new Date(Date.UTC(
                         dateObj.getFullYear(),
                         dateObj.getMonth(),
                         dateObj.getDate(),
