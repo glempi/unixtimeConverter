@@ -104,8 +104,8 @@ Item {
 
                 if (dateObj && !isNaN(dateObj.getTime())) {
 
-                    const hasExplicitTimezone = /(?:Z|GMT|UTC|[+-]\\d{2}:?\\d{2})$/i.test(trimmed);
-                    const isIsoDateOnly = /^\\d{4}-\\d{2}-\\d{2}$/.test(trimmed);
+                    const hasExplicitTimezone = /(?:Z|GMT|UTC|[+-]\d{2}:?\d{2})$/i.test(trimmed);
+                    const isIsoDateOnly = /^\d{4}-\d{2}-\d{2}$/.test(trimmed);
                     const date = parsedAsNative && (hasExplicitTimezone || isIsoDateOnly) ? dateObj : new Date(Date.UTC(
                         dateObj.getFullYear(),
                         dateObj.getMonth(),
