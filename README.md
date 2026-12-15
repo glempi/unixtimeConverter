@@ -22,16 +22,16 @@ This returns:
 2024-01-01T00:00:00.000Z
 ```
 
-To use a custom output format, add a Qt date-time format after the timestamp:
+To use a custom output format, add a date-time format after the timestamp with '\' as separator:
 
 ```text
-1704067200 yyyy-MM-dd HH:mm:ss
+1704067200 \ yyyy-MM-dd HH:mm:ss
 ```
 
 Use `iso` as the format name to return ISO 8601 output:
 
 ```text
-1704067200 iso
+1704067200 \ iso
 ```
 
 ### Date to Unix timestamp
@@ -50,6 +50,8 @@ You can also enter date and date-time values in formats such as:
 - `dd.MM.yyyyTHH:mm:ss`
 - `yyyy-MM-dd`
 - `MM/dd/yyyy`
+
+and more
 
 Locale date formats are also detected with `Qt.locale()`.
 

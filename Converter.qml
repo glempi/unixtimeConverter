@@ -20,7 +20,7 @@ Item {
         // console.log("Converter 1 query:", query)
 
         const trimmed = query.trim();
-        const parts = trimmed.split(/\s+/);
+        const parts = trimmed.split(/\\+/);
         const locale = Qt.locale();
 
         let result = "";
@@ -34,7 +34,7 @@ Item {
                 return null
             }
 
-            format = parts.slice(1).join(" ")
+            format = parts[1]
 
             if (format.toLowerCase() === "iso") {
                 result = date.toISOString();
@@ -103,7 +103,7 @@ Item {
 
                 if (dateObj && !isNaN(dateObj.getTime())) {
 
-                    const date = new Date(Date.UTC(
+                    const date = trimmed.endsWith("Z") ? dateObj : new Date(Date.UTC(
                         dateObj.getFullYear(),
                         dateObj.getMonth(),
                         dateObj.getDate(),

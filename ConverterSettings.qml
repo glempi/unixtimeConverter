@@ -28,7 +28,7 @@ PluginSettings {
         width: parent.width
         text: "Unix Timestamp to Date"
         font.pixelSize: Theme.fontSizeMedium
-        font.weight: Font.SemiBold
+        font.weight: Font.Medium
         color: Theme.surfaceText
         topPadding: Theme.spacingM
     }
@@ -52,7 +52,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "Add iso explicitly, or use a date-time format for custom output."
+        text: "Add iso explicitly, or use a date-time format for custom output. Use separator '\\'"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.surfaceVariantText
         wrapMode: Text.WordWrap
@@ -61,7 +61,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "1704067200 iso"
+        text: "1704067200 \\ iso"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
@@ -70,7 +70,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "1704067200 yyyy-MM-dd HH:mm:ss"
+        text: "1704067200 \\ yyyy-MM-dd HH:mm:ss"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.primary
         wrapMode: Text.WordWrap
@@ -81,7 +81,7 @@ PluginSettings {
         width: parent.width
         text: "Date to Unix Timestamp"
         font.pixelSize: Theme.fontSizeMedium
-        font.weight: Font.SemiBold
+        font.weight: Font.Medium
         color: Theme.surfaceText
         topPadding: Theme.spacingM
     }
@@ -123,16 +123,25 @@ PluginSettings {
 
     StyledText {
         width: parent.width
+        text: "2024-01-01 12:30:00"
+        font.pixelSize: Theme.fontSizeSmall
+        color: Theme.primary
+        wrapMode: Text.WordWrap
+        font.family: Theme.monoFontFamily
+    }
+
+    StyledText {
+        width: parent.width
         text: "Supported Formats"
         font.pixelSize: Theme.fontSizeMedium
-        font.weight: Font.SemiBold
+        font.weight: Font.Medium
         color: Theme.surfaceText
         topPadding: Theme.spacingM
     }
 
     StyledText {
         width: parent.width
-        text: "yyyy-MM-dd, dd-MM-yyyy, dd.MM.yyyy, MM/dd/yyyy, and date-times using HH:mm or HH:mm:ss. Your locale date formats are also supported."
+        text: "yyyy-MM-dd, dd-MM-yyyy, dd.MM.yyyy, MM/dd/yyyy, and date-times using HH:mm or HH:mm:ss and much more. Your locale date formats are also supported."
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.surfaceVariantText
         wrapMode: Text.WordWrap
@@ -142,7 +151,7 @@ PluginSettings {
         width: parent.width
         text: "Using a Result"
         font.pixelSize: Theme.fontSizeMedium
-        font.weight: Font.SemiBold
+        font.weight: Font.Medium
         color: Theme.surfaceText
         topPadding: Theme.spacingM
     }
