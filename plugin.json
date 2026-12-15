@@ -1,0 +1,15 @@
+{
+  "id": "unixtimeConverter",
+  "name": "Unixtime converter",
+  "description": "unixtime to human readable format",
+  "version": "1.0.0",
+  "author": "magum",
+  "icon": "compare_arrows",
+  "type": "launcher",
+  "trigger": "~",
+  "viewMode": "list",
+  "viewModeEnforced": false,
+  "component": "./Converter.qml",
+  "settings": "./ConverterSettings.qml",
+  "permissions": ["settings_read", "settings_write"]
+}
