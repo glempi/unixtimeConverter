@@ -8,18 +8,12 @@ A launcher plugin for [Dux Modular Shell](https://github.com/JustLinuxUser/dms) 
 - Convert a Unix timestamp with a custom Qt date-time format
 - Convert date and date-time strings to Unix timestamps
 - Copy the converted value to the clipboard from the launcher
-- Configure the plugin trigger
 
-## Usage
-
-Open the DMS launcher and enter the configured trigger followed by a value.
-
-The default trigger is `~` in `plugin.json`; the component may also load the saved trigger from plugin settings.
 
 ### Unix timestamp to date
 
 ```text
-~ 1704067200
+1704067200
 ```
 
 This returns:
@@ -31,19 +25,19 @@ This returns:
 To use a custom output format, add a Qt date-time format after the timestamp:
 
 ```text
-~ 1704067200 yyyy-MM-dd HH:mm:ss
+1704067200 yyyy-MM-dd HH:mm:ss
 ```
 
 Use `iso` as the format name to return ISO 8601 output:
 
 ```text
-~ 1704067200 iso
+1704067200 iso
 ```
 
 ### Date to Unix timestamp
 
 ```text
-~ 2024-01-01
+2024-01-01
 ```
 
 This returns the Unix timestamp for the date.
@@ -77,5 +71,4 @@ The launcher result includes a copy action. Selecting the result copies the conv
 - Name: `Unixtime converter`
 - Version: `1.0.0`
 - Type: `launcher`
-- Default trigger: `~`
 - Required permissions: `settings_read`, `settings_write`

@@ -23,9 +23,8 @@ Item {
         const parts = trimmed.split(/\s+/);
         const locale = Qt.locale();
 
-        const format = parts.length >= 2 ? parts[1] : "iso";
-
         let result = "";
+        let format = "iso"
 
         if (parts.length >= 2) {
             const value = Number(parts[0]);
@@ -35,7 +34,7 @@ Item {
                 return null
             }
 
-            const format = parts.slice(1).join(" ")
+            format = parts.slice(1).join(" ")
 
             if (format.toLowerCase() === "iso") {
                 result = date.toISOString();
@@ -60,9 +59,9 @@ Item {
 
                 // console.log("not number mode - try to detect date-time format", trimmed)
 
-                let date = new Date(trimmed);
+                let dateObj = new Date(trimmed);
 
-                if (!date || isNaN(date.getTime())) {
+                if (!dateObj || isNaN(dateObj.getTime())) {
 
                     const formats = [
                         "dd-MM-yyyy",
@@ -74,37 +73,51 @@ Item {
                         "dd-MM-yyyyTHH:mm:ss",
                         "dd.MM.yyyyTHH:mm:ss",
                         "dd.MM.yyTHH:mm:ss",
+                        "dd-MM-yyyy HH:mm",
+                        "dd.MM.yyyy HH:mm",
+                        "dd.MM.yy HH:mm",
+                        "dd-MM-yyyy HH:mm:ss",
+                        "dd.MM.yyyy HH:mm:ss",
+                        "dd.MM.yy HH:mm:ss",
                         "yyyy-MM-dd",
                         "MM/dd/yyyy",
                         "MM/dd/yy",
+                        "MM/dd/yyyy HH:mm",
+                        "MM/dd/yy HH:mm",
+                        "MM/dd/yyyy HH:mm:ss",
+                        "MM/dd/yy HH:mm:ss",
                         locale.dateFormat(locale.ShortFormat),
                         locale.dateFormat(locale.LongFormat)
                     ];
 
                     for (const fmt of formats) {
                         const parsed = Date.fromLocaleString(locale, trimmed, fmt);
-                        const dateObj = new Date(parsed);
+                        dateObj = new Date(parsed);
 
                         if (dateObj && !isNaN(dateObj.getTime())) {
-
-                            date = new Date(Date.UTC(
-                                dateObj.getFullYear(),
-                                dateObj.getMonth(),
-                                dateObj.getDate(),
-                                dateObj.getHours(),
-                                dateObj.getMinutes(),
-                                dateObj.getSeconds()
-                            ));
-
+                            format = fmt
                             break;
                         }
                     }
                 }
 
-                if (date && !isNaN(date.getTime())) {
-                    const unix = Math.floor(date.getTime() / 1000);
-                    result = unix.toString();
+                if (dateObj && !isNaN(dateObj.getTime())) {
+
+                    const date = new Date(Date.UTC(
+                        dateObj.getFullYear(),
+                        dateObj.getMonth(),
+                        dateObj.getDate(),
+                        dateObj.getHours(),
+                        dateObj.getMinutes(),
+                        dateObj.getSeconds()
+                    ));
+
+                    if (date && !isNaN(date.getTime())) {
+                        const unix = Math.floor(date.getTime() / 1000);
+                        result = unix.toString();
+                    }
                 }
+
             }
         }
 
