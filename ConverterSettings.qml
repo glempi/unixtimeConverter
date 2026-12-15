@@ -52,7 +52,7 @@ PluginSettings {
 
     StyledText {
         width: parent.width
-        text: "Add iso explicitly, or use a Qt date-time format for custom output."
+        text: "Add iso explicitly, or use a date-time format for custom output."
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.surfaceVariantText
         wrapMode: Text.WordWrap
